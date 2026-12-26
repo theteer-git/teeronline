@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.teerresult.theteer",
+      "sha256_cert_fingerprints": [
+        "AB:0D:58:B1:BB:26:A2:AA:03:CC:BF:77:F7:44:AD:D2:5C:40:C3:BB:79:5A:20:95:93:BC:D4:D0:59:F3:8E:51"
+      ]
+    }
+  }
+]
